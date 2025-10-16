@@ -1,0 +1,1 @@
+This dataset comprises audio recordings generated in response to eight types of physical events within a smart home environment. The eight event categories are: “alarm,” “door-ring,” “faucet turned on,” “fan-on,” “gas-stove-on,” “kettle-heating,” “microwave-heating,” and “range-hood-on.”
